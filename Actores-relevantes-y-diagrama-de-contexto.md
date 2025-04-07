@@ -5,4 +5,4 @@
 - Sistema externo (DataWarehouse)
 
 **Diagrama de contexto**
-![Diagrama_en_blanco_-_Página_1](uploads/453b105237229049f5a0fddbad6b6b68/Diagrama_en_blanco_-_Página_1.png)
+![Diagrama_en_blanco_-_Página_1__1_](uploads/739182c850fd773e5fa7cc3f1abfc78c/Diagrama_en_blanco_-_Página_1__1_.png)
