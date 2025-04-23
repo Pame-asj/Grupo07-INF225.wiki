@@ -6,4 +6,4 @@
 
 **Diagrama de contexto**
 
-![Diagrama_en_blanco_-_Página_1__3_](uploads/f35fe5adc17cb8802e280cda0ec898f4/Diagrama_en_blanco_-_Página_1__3_.png)
+![Diagrama_en_blanco__2_](uploads/5f34757416377d8c84f8a455a35f9a32/Diagrama_en_blanco__2_.png)
