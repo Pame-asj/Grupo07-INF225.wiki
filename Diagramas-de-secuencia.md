@@ -8,7 +8,7 @@ Quiero: Acceder a una lista de ensayos disponibles asignados a mi curso y colegi
 Para: Practicar de manera personalizada cuando lo necesite 
 ```
 
-![diagrama_Sec1](uploads/ee123ff31a2d090c8ce44e6f2dd9d2c5/diagrama_Sec1.jpeg)
+![diagrama_Sec1]![plantuml](uploads/1a8300e2196a262bfbe0043b41e086cd/plantuml.png)(uploads/ee123ff31a2d090c8ce44e6f2dd9d2c5/diagrama_Sec1.jpeg)
 
 
 
