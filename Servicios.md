@@ -30,4 +30,4 @@ Las respuestas se entregan en formato JSON con información como nombre del cole
 ```
 
 
-Estos servicios se utilizan en el sistema, por ejemplo, para validar que los ensayos se asocien solo a colegios y cursos reales, evitando registros inválidos.
+Estos servicios se utilizan en el sistema, por ejemplo, para validar que los ensayos se asocien solo a colegios y cursos reales, evitando registros inválidos y por la misma razón en el acceso y autenticación de los usuarios correspondientes como los docentes y estudiantes.
