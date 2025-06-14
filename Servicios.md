@@ -13,6 +13,21 @@ _Método HTTP a usar_
 
 Todos los servicios usarían el método GET.
 
+_Entradas_
+
+Algunos servicios esperan ciertos parámetros en la URL. Para obtener los cursos de un colegio, se debe especificar el código RBD (ID colegio) en la forma https://api.sip.cl/colegios/{rbd}/cursos, para obtener estudiantes, se requiere también el código del curso.
+
 _Formato de respuesta_
 
-Las respuestas se entregan en formato JSON con información como nombre del colegio, nivel del curso, RUT de estudiantes y profesores, etc.
+Las respuestas se entregan en formato JSON con información como nombre del colegio, nivel del curso, RUT de estudiantes y profesores, etc. Formato esperado:
+
+```json
+{
+  "rbd": "123",
+  "nombre": "NombreColegio",
+  "direccion": "NombreDireccion"
+}
+```
+
+
+Estos servicios se utilizan en el sistema, por ejemplo, para validar que los ensayos se asocien solo a colegios y cursos reales, evitando registros inválidos.
