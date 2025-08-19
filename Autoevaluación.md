@@ -5,12 +5,14 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 ### **Stakeholders**  
 Estado: **Representado** <br>
 Los interesados claves están identificados, hay responsabilidades acordadas y comunicación entre las partes, pero no una participación activa en donde se de feedback como para que pase a estado "involucrado".
 
 ### **Requisitos**  
-Estado:
+Estado: **Tratados** <br>
+Las solución es aceptable, los requisitos coinciden con el sistema, son funcionales y su valor es claro, con la aprobación de los stakeholders se podría pasar al estado "cumplido".
 
 ### **Sistema de software**  
 Estado: **Listo para despliegue** <br>
@@ -29,4 +31,4 @@ El equipo utiliza activamente la forma de trabajo definida previamente, siguiend
 
 ### **Equipo**  
 Estado: **Colaborando** <br>
-El equipo comienza a trabajar de forma conjunta, hay comunicación y cooperación básica entre los miembros, sin embargo aun no existe una dinámica fuerte de confianza y/o sinergía.
+El equipo comienza a trabajar de forma conjunta, hay comunicación y cooperación básica entre los miembros, sin embargo aun no existe una dinámica fuerte de confianza y/o sinergia.
