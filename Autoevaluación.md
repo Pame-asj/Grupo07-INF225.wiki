@@ -1,8 +1,25 @@
 ---
 title: Autoevaluación del estado del proyecto
 ---
-### **Stakeholders**  
-Estado: Represented  
-Los interesados claves están identificados, hay responsabilidades acordadas y comunicación entre las partes, pero no una participación activa en donde se de feedback como para que pase a estado "involved".
 
-### **Requisitos**
+### **Stakeholders**  
+Estado: **Representado**
+Los interesados claves están identificados, hay responsabilidades acordadas y comunicación entre las partes, pero no una participación activa en donde se de feedback como para que pase a estado "involucrado".
+
+### **Requisitos**  
+Estado:
+
+### **Sistema de software**  
+Estado:
+
+### **Oportunidad**  
+Estado:
+
+### **Trabajo**  
+Estado:
+
+### **Forma de trabajo**  
+Estado:
+
+### **Equipo**  
+Estado:
