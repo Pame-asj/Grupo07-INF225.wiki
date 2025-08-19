@@ -1,11 +1,6 @@
 ---
 title: Autoevaluación del estado del proyecto
 ---
-
-
-
-
-
 ### **Stakeholders**  
 Estado: **Representado** <br>
 Los interesados claves están identificados, hay responsabilidades acordadas y comunicación entre las partes, pero no una participación activa en donde se de feedback como para que pase a estado "involucrado".
@@ -19,7 +14,8 @@ Estado: **Listo para despliegue** <br>
 Si bien el sistema no es accesible para los usuarios finales aun, ha sido implementado y probado, también está listo para ser puesto en producción.
 
 ### **Oportunidad**  
-Estado:
+Estado: **Valor establecido** <br>
+Se identifica el valor, hay un objetivo y criterios de aceptación claros, pero no hay un análisis de los riesgos asociados
 
 ### **Trabajo**  
 Estado: **Concluido** <br>
