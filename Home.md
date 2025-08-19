@@ -10,3 +10,5 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados finales)
+
+* [Autoevaluación](Autoevaluación)
