@@ -12,4 +12,5 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Resultados finales](Resultados finales)
 ---
 * [Autoevaluación](Autoevaluación)
+* [2 Alphas prioritarios](2 Alphas prioritarios)
 * [Riesgos identificados](Riesgos identificados)
