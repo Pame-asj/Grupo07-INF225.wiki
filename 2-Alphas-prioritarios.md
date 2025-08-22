@@ -1,7 +1,7 @@
 Los dos Alphas elegidos como prioritarios fueron los siguientes:
 
-- Stakeholders **Estado**: Representado.
-- Oportunidad, **Estado**: Valor establecido.
+- Stakeholders, Estado: **Representado.**
+- Oportunidad, Estado: **Valor establecido.**
 
 Ambos Alphas fueron elegidos por varios factores de suma importancia, tales como:
 
