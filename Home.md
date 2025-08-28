@@ -9,8 +9,8 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
-* [Resultados finales](Resultados finales)
+* [Resultados finales](Resultados-finales)
 ---
 * [Autoevaluación](Autoevaluación)
-* [2 Alphas prioritarios](2 Alphas prioritarios)
-* [Riesgos identificados](Riesgos identificados)
+* [2 Alphas prioritarios](2-Alphas-prioritarios)
+* [Riesgos identificados](Riesgos-identificados)
