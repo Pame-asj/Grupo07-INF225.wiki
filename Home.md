@@ -15,4 +15,4 @@ Los elementos trabajados en esta sección son los siguientes:
 * [2 Alphas prioritarios](2-Alphas-prioritarios)
 * [Riesgos identificados](Riesgos-identificados)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
-* [Método Planning Poker](Método-Planning-Poker)
+* [Método Planning Poker](Método-Planning-Poker-y-HU-Prioridad)
