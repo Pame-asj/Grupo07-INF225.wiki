@@ -21,7 +21,7 @@ Usaremos: **1, 2, 3, 5, 8** (mayor número = más esfuerzo/incertidumbre).
 | **HU005** | Compartir ensayo en Google Classroom | **2** | Generar y exponer un enlace directo del ensayo para copiar/pegar en Classroom (sin integración OAuth ni APIs). |
 
 
-## Descomposición en tareas (WBS)
+## Descomposición en tareas (WBS) - HU001
 
 - **T1. Modelo**
   - Añadir `Pregunta.is_free: bool` y `Pregunta.tags: M2M(Tag)` (si no existe).
