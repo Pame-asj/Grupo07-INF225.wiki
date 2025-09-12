@@ -10,4 +10,4 @@ El sistema, también permite generar estadísticas por tipo de pregunta o etique
 
 Adicionalmente, el sistema permite importar resultados históricos tanto de plataformas anteriores de la institución como de la Plataforma de Datos Abiertos del MINEDUC, estos resultados de integran con los actuales, permitiendo el análisis comparativo y reportes históricos actualizados.
 
-<img width="629" height="611" alt="image" src="https://github.com/user-attachments/assets/61cfc42b-dcca-425e-8f94-064264ed7057" />
+<img width="631" height="612" alt="image" src="https://github.com/user-attachments/assets/d1a0c3e3-ddb6-4976-8312-27bb9629af8e" />
