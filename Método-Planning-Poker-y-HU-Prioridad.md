@@ -20,7 +20,7 @@ Usaremos: **1, 2, 3, 5, 8** (mayor número = más esfuerzo/incertidumbre).
 | **HU-004-A** | Gráficos por etiquetas (docente) | **5** | Agregaciones por etiqueta + filtros + visualización; requiere queries y UI. |
 | **HU-004-B** | Gráficos por etiquetas (estudiante) | **3** | Similar a docente pero solo datos personales; menor complejidad. |
 | **HU-005** | Exportar reportes (PDF/Excel) | **5** | Generación de archivo + formato + filtros aplicados; librerías (reportlab/xlsxwriter/CSV). |
-| **HU-006** | Compartir ensayo en Google Classroom | **2** |  |
+| **HU-006** | Compartir ensayo en Google Classroom | **2** | Generar y exponer un enlace directo del ensayo para copiar/pegar en Classroom (sin integración OAuth ni APIs). |
 
 
 ## Descomposición en tareas (WBS)
