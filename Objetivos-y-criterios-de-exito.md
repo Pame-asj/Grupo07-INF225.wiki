@@ -1,10 +1,12 @@
-**Objetivo:**
+**Objetivo (actualizado):**  
 
-Desarrollar una plataforma web simulada que permita la rendición de ensayos PAES de manera organizada, incluyendo la gestión de preguntas, la aplicación de los ensayos y la visualización de resultados, con el fin de representar el funcionamiento esperado de un sistema pensado para el contexto escolar.
+Desarrollar una plataforma web para rendir ensayos PAES y practicar por contenidos, gestionando preguntas (incluidas “libres” con etiquetas), mostrando resultados y análisis, integrando datos oficiales y facilitando la difusión de ensayos.
 
-**Criterios de Éxito:**
+**Criterios de Éxito (actualizados):**
 
-- El sistema permite crear ensayos a partir de un banco de preguntas clasificado por materia.
-- Se puede rendir un ensayo desde la plataforma, incluyendo un control de tiempo y entrega de resultados al finalizar.
-- Las funcionalidades están divididas según el tipo de usuario: estudiante, docente o visualizador.
-- Se generan reportes estadísticos con gráficos de progreso y comparaciones, que muestran los resultados organizados por estudiante, curso y tipo de ensayo.
+- El banco permite marcar preguntas como “libres” y etiquetarlas; la práctica por contenido usa solo preguntas libres según las etiquetas elegidas.
+- Se pueden crear y rendir ensayos con control de tiempo y visualización de resultados al finalizar.
+- Las vistas y acciones están separadas por rol (estudiante, docente, visualizador), restringiendo la edición del banco a docentes.
+- Se cargan datos oficiales con validación de esquema/tipos y quedan integrados en los reportes históricos.
+- Docentes y estudiantes pueden ver gráficos por etiquetas (porcentajes correctas/incorrectas) con filtros básicos.
+- Los reportes pueden exportarse en un formato estándar (PDF o Excel) y los ensayos pueden compartirse mediante enlace directo.
