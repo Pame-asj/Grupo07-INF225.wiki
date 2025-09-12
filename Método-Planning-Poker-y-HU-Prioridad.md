@@ -21,3 +21,25 @@ Usaremos: **1, 2, 3, 5, 8** (mayor número = más esfuerzo/incertidumbre).
 | **HU-004-B** | Gráficos por etiquetas (estudiante) | **3** | Similar a docente pero solo datos personales; menor complejidad. |
 | **HU-005** | Exportar reportes (PDF/Excel) | **5** | Generación de archivo + formato + filtros aplicados; librerías (reportlab/xlsxwriter/CSV). |
 | **HU-006** | Compartir ensayo en Google Classroom | **2** |  |
+
+
+## Descomposición en tareas (WBS)
+
+- **T1. Modelo**
+  - Añadir `Pregunta.is_free: bool` y `Pregunta.tags: M2M(Tag)` (si no existe).
+  - Helpers de consulta: `Pregunta.libres()` y `libres_por_tags(...)`.
+- **T2. Formularios (Docente)**
+  - `PreguntaForm`: campos `is_free` y `tags`; validación “si es libre ⇒ ≥1 etiqueta”.
+  - **Mejora**: si no hay `tags`, permitir usar `temas` como respaldo y **autogenerar tags** (slugify).
+- **T3. Vistas**
+  - Crear/editar pregunta: persistencia de `is_free`, `tags` y `opciones`.
+  - Listado con filtro para mostrar solo libres.
+  - Vistas de **crear tema** y **crear etiqueta (tag)**.
+- **T4. Templates (Docente)**
+  - `preguntas/formulario.html`: mostrar `is_free`, `tags`, mensajes de error.
+  - `preguntas/listar.html`: columnas **Temas**, **Etiquetas**, **Libre** + filtro **Solo libres**.
+  - Botones **Crear tema** y **Crear etiqueta**.
+- **T5. Pruebas manuales**
+  - Crear/editar/eliminar preguntas; marcar como libres; filtrar; crear temas y etiquetas.
+- **T6. Sibir**
+  - Subir a git
