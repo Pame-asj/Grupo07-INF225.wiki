@@ -41,3 +41,8 @@ Usaremos: **1, 2, 3, 5, 8** (mayor número = más esfuerzo/incertidumbre).
   - Crear/editar/eliminar preguntas; marcar como libres; filtrar; crear temas y etiquetas.
 - **T6. Sibir**
   - Subir a git
+
+
+## Justificación elección HU001
+
+Consideramos HU001 es la más importante porque entrega valor pedagógico clave, tiene alto impacto en los usuarios finales y bajo riesgo técnico, junto con ser una historia de usuario clave para el desarrollo de graficos y estudios que se realizarán en futuras adiciones. 
