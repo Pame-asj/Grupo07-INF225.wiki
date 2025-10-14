@@ -1,1 +1,54 @@
-a
+# Elección de los endpoints
+
+
+Se eligieron **dos endpoints operativos** y distintos:
+
+- `Endpoint A` **Crear ensayo (Docente):** `POST /docente/ensayos/crear/`
+- `Endpoint B` **Gráficos por etiquetas (Docente):** `GET /docente/graficos/`
+
+Cada endpoint refleja un escenario funcional diferente (HU de **gestión** y HU de **análisis**).
+
+> Código de pruebas: `AutoridadDocente/tests/test_endpoints.py`
+
+
+# Diseño de dos pruebas por endpoint
+
+Para cada endpoint se definieron dos casos de prueba con `input`, `output` y `contexto`.
+
+### `Endpoint A` Crear ensayo (Docente)
+
+| Caso | Input / Contexto de ejecución | Output esperado |
+|---|---|---|
+| **A1 – Válido (equivalencia)** | Docente autenticado. Form con datos mínimos válidos: `titulo`, `nivel (choice)`, `colegio`. | 302 (redirect) tras creación. Ensayo existe en BD. |
+| **A2 – Inválido (frontera)** | Docente autenticado. Falta campo obligatorio `titulo`. | 200 (se re-muestra el formulario) y errores en `form.errors["titulo"]`. |
+
+### `Endpoint B` Gráficos por etiquetas (Docente)
+
+| Caso | Input / Contexto de ejecución | Output esperado |
+|---|---|---|
+| **B1** Acceso sin login (excepción esperada) | Petición no autenticada a `/docente/graficos/`. | **302** (redirección a login). |
+| **B2** Docente + datos (equivalencia) | Docente autenticado. Existen `Tag`, `Pregunta libre` con esa etiqueta y 1 respuesta correcta en BD de pruebas. Query: `?tags=[id_tag]`. | 200, usa template `graficos.html`. Contexto consistente: `data_labels=[tag]`, `data_correctas=[1]`, `data_incorrectas=[0]`, `total_global=1`. |
+
+---
+
+# Estrategias de prueba: Equivalencias y Fronteras
+
+- **Equivalencias (casos “normales”)**: probamos con datos válidos típicos para confirmar que el flujo funciona (A1 al crear ensayo y B2 al ver gráficos).
+
+- **Fronteras (límite de validación)**: probamos justo cuando falta un dato obligatorio (A2 sin `titulo`). Comprobar que el sistema rechaza entradas incompletas.
+
+- **Excepción esperada (acceso)**: probamos sin iniciar sesión (B1) y verificamos la redirección al login. *Sirve para asegurar que el endpoint está protegido*.
+
+Con estos tres tipos se cubre uso normal, errores de entrada y seguridad básica.
+
+
+
+
+# Implementación
+
+- Framework: **unittest** (vía `django.test.TestCase`).
+- 1 clase por endpoint, 2 métodos de prueba por clase. `setUpClass/tearDownClass` + `setUpTestData` para crear usuarios, ensayos, preguntas, etiquetas y respuestas.
+
+# Ejecución
+
+<img width="1062" height="768" alt="image" src="https://github.com/user-attachments/assets/5354f9ff-b6fe-4b11-9894-92ea6de0bfa2" />
