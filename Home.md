@@ -16,3 +16,4 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Riesgos identificados](Riesgos-identificados)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 * [Método Planning Poker y HU Prioridad](Método-Planning-Poker-y-HU-Prioridad)
+* [endpoints‐tests](endpoints‐tests)
