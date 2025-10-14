@@ -57,3 +57,22 @@ Con estos tres tipos se cubre uso normal, errores de entrada y seguridad básica
 # Ejecución
 
 <img width="1062" height="768" alt="image" src="https://github.com/user-attachments/assets/5354f9ff-b6fe-4b11-9894-92ea6de0bfa2" />
+
+
+## Evidencia de registro — HU003 (Gráficos por etiquetas)
+- **Vista + Template de Gráficos (Chart.js)** — implementación, filtros por etiquetas y render de barras apiladas. `01 h : 10 m`
+- **Agregación de datos** — consulta por etiquetas (correctas/incorrectas), contexto y tabla resumen. `00 h : 50 m`
+- **Seeder de resultados** — comando `seed_resultados` para sumar intentos y respuestas de prueba. `00 h : 50 m`
+- **Integración de navegación + ajuste de template** — link “Gráficos” y corrección JS con `json_script`. `01 h : 20 m`
+
+**Tiempo total HU003:** **03 h : 00 m**
+
+---
+
+## Evidencia de registro — Pruebas (unittest) por endpoints
+- **Diseño de casos** — selección de 2 endpoints y 2 pruebas por endpoint (equivalencias/frontera/acceso). `00 h : 40 m`
+- **Implementación de tests** — `TestCrearEnsayoEndpoint` y `TestGraficosEndpoint` con `setUpClass`/`setUpTestData`. `01 h : 40 m`
+- **Ejecución y evidencia** — corrida de pruebas, verificación de resultados y captura para la wiki. `00 h : 30 m`
+
+**Tiempo total Pruebas:** **02 h : 50 m**
+
