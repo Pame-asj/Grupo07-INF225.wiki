@@ -1,3 +1,8 @@
+## HU Prioridad (segunda)
+Elegimos la HU003 (Gráficos por etiquetas – Docente) como segunda prioridad porque transforma los datos en información para la toma de decisiones pedagógicas (fortalezas/debilidades, cursos y periodos). Va en conjunto con la HU001 (etiquetas y preguntas libres), por lo que valida temprano que nuestra estructura de datos y filtros funcionan de punta a punta. Aporta alto valor visible al usuario (panel simple con porcentajes correctas/incorrectas) con esfuerzo menor (3 SP usando consultas agregadas y Chart.js) y bajo riesgo técnico: no requiere flujos complejos ni integraciones externas. Además, deja lista la base para futuras HUs (gráficos para estudiantes, reportes/exportación y comparación con datos oficiales).
+
+---
+
 # Elección de los endpoints
 
 
