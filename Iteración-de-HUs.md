@@ -1,4 +1,4 @@
-## **HU 1: Marcar preguntas como "libres" y asignar etiquetas**
+## **HU 1: Marcar preguntas del Banco como "libres"**
 
 ### Evaluación y pruebas
 
@@ -8,7 +8,7 @@
 
 ### Rationale
 
-## **HU 3: Visualizar **
+## **HU 3: Gráficos por etiquetas **
 
 ### Evaluación y pruebas
 
