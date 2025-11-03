@@ -35,7 +35,7 @@ Para las pruebas realizadas sobre el endpoint **/docente/gráficos** se ejecutar
 
   * Exactitud: agregaciones devuelven conteos correctos.
 
-  * Rendimiento básico: página responde correctamente con dataset pequeño (sin optimizaciones aún).
+  * Rendimiento básico: página responde correctamente con datos pequeño.
 
 * Problemas o mejoras detectadas
 
