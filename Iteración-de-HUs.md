@@ -15,7 +15,7 @@ Para las pruebas realizadas sobre el endpoint **/docente/ensayos/crear** se ejec
 
   * Modificabilidad/Testabilidad: formularios y vistas separadas; tests de endpoint reproducibles.
 
-* Problemas o mejoras detectadas: Si bien no se detectaron fallos en la validación de campos ni en la autenticación al momento de crear los ensayos, nos dimos cuenta de que las etiquetas se cargaban sin control de duplicados, por lo que se podrían crear dos etiquetas con el mismo nombre y generar inconsistencias en los filtros y para las estadísticas al momento de visualizar los resultados.
+* Problemas o mejoras detectadas: Si bien no se detectaron fallos en la validación de campos ni en la autenticación al momento de crear los ensayos, nos dimos cuenta de que las preguntas marcadas como "libre" están disponibles al momento de crear los ensayos, lo cual no debería ser así ya que esas preguntas están pensadas para practicar y no para los ensayos, esto afecta entonces a la integridad del contenido del ensayo, altera las calificaciones y reduce la trazabilidad al no poder identificar si la pregunta fue utilizada en un ensayo o de práctica.
 
 ### Modificaciones de código
 
