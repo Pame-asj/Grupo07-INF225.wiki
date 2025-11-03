@@ -31,14 +31,18 @@ Para las pruebas realizadas sobre el endpoint **/docente/gráficos** se ejecutar
 
   * B2 (equivalencia): docente + datos de prueba por etiqueta → 200, render graficos.html y contexto consistente (labels, correctas, incorrectas, total_global).
 
-* Arquitectura/Concerns cubiertos:
 
-  * Exactitud: agregaciones devuelven conteos correctos.
+* Arquitectura / Concerns cubiertos
+  * Seguridad / Integridad: acceso solo para docentes; se ignoran IDs de etiqueta inválidos o inexistentes.
+  * Rendimiento / Escalabilidad: se limita el número de etiquetas simultáneas (máx. 5) para evitar consultas pesadas.
+  * Corrección: el agregado usa conteo de correctas vs. incorrectas por etiqueta, suministrando datos confiables a la UI.
 
-  * Rendimiento básico: página responde correctamente con datos pequeño.
 
 * Problemas o mejoras detectadas
+  * Sin datos: cuando no hay respuestas para las etiquetas seleccionadas, se muestra mensaje informativo y se sugiere ajustar filtros.
+  * Selección excesiva de etiquetas: se corta a 5 para estabilidad.
 
 ### Modificaciones de código
-
+- `AutoridadDocente/views.py`
+- `AutoridadDocente/templates/graficos.html`
 ### Rationale
