@@ -73,3 +73,15 @@ Se requiere una arquitectura centrada en la persistencia confiable de datos, con
 
 4. **Auditoría exhaustiva vs. volumen histórico y mantenimiento:**  
    Se implementa la persistencia de versiones históricas y auditorías de cambios para mantener un registro completo de modificaciones. Esta medida fortalece la integridad y transparencia del sistema, pero incrementa el volumen de datos históricos y la necesidad de tareas de mantenimiento periódico.
+
+
+### Evidencia de registro (trabajo y tiempo)
+- Concern 1 (Integridad y control de acceso): explicación, atributos, decisiones e impacto: `00 h : 45 m`
+- Concern 2 (Calidad y confiabilidad de gráficos): explicación, atributos, decisiones e impacto: `00 h : 40 m`
+- Concern 3 (Consistencia e integridad de calificaciones): explicación, atributos, decisiones e impacto: `00 h : 40 m`
+- Trade-offs identificados: redacción de 4 trade-offs y justificación: `00 h : 45 m`
+- Índice (resumen): síntesis y verificación de correspondencia con contenidos: `00 h : 10 m`
+- Revisión — Consistencia terminológica y ortografía del contenido (solo secciones del hito): `00 h : 20 m` 
+- Verificación — Estructura de encabezados y enlaces internos entre secciones: `00 h : 10 m` 
+
+**Tiempo total: ** **03 h : 30 m**
