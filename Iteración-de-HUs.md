@@ -45,4 +45,13 @@ Para las pruebas realizadas sobre el endpoint **/docente/gráficos** se ejecutar
 ### Modificaciones de código
 - `AutoridadDocente/views.py`
 - `AutoridadDocente/templates/graficos.html`
-### Rationale
+
+1) **Saneo y límite de filtros `tags` (views)**
+   - Qué: Convertimos tags a int con try/except, ignoramos valores inválidos/inexistentes, eliminamos duplicados más un tope de 5 etiquetas por consulta. Exponemos selected_tag_ids ya saneados y con los warning.
+   - Dónde: `AutoridadDocente/views.py` (`graficos_docente`).
+   - Por qué: Seguridad/Integridad (evita id maliciosos) y Rendimiento (evita consultas con demasiados filtros).
+
+2) **Agregación segura y template simple**
+   - Qué: Calculamos en backend total, correctas e incorrectas por etiqueta, muestra también filter_warnings y mensaje “sin datos”.
+   - Dónde: `AutoridadDocente/views.py`, `AutoridadDocente/templates/graficos.html`.
+   - Por qué: Corrección/Transparencia (métricas únicas y consistentes) y Mantenibilidad.
