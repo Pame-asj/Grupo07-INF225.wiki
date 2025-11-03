@@ -17,3 +17,4 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 * [Método Planning Poker y HU Prioridad](Método-Planning-Poker-y-HU-Prioridad)
 * [Endpoints tests ‐ HU Prioridad 2](Endpoints-tests-‐-HU-Prioridad-2)
+* [Iteración de HUs](Iteración-de-HUs)
