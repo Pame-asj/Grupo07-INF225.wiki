@@ -18,8 +18,9 @@ Para las pruebas realizadas sobre el endpoint **/docente/ensayos/crear** se ejec
 * Problemas o mejoras detectadas: Si bien no se detectaron fallos en la validación de campos ni en la autenticación al momento de crear los ensayos, nos dimos cuenta de que las preguntas marcadas como "libre" están disponibles al momento de crear los ensayos, lo cual no debería ser así ya que esas preguntas están pensadas para practicar y no para los ensayos, esto afecta entonces a la integridad del contenido del ensayo, altera las calificaciones y reduce la trazabilidad al no poder identificar si la pregunta fue utilizada en un ensayo o de práctica.
 
 ### Modificaciones de código
-
-### Rationale
+- `AutoridadDocente/forms.py`
+Se filtran las preguntas mostradas en el formulario de ensayos y se restringe la selección de preguntas con `is_free=False`.
+Rationale: refuerza el concern 1 de integridad y control de acceso al asegurar que las preguntas libres no puedan seleccionarse para crear ensayos, mejorando la funcional
 
 ## **HU 3: Gráficos por etiquetas**
 
