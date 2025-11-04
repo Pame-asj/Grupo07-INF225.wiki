@@ -37,7 +37,7 @@ Rationale: refuerza el concern 1 de integridad y control de acceso al asegurar q
 ## **HU 3: Gráficos por etiquetas**
 
 ### Evaluación y pruebas
-Para las pruebas realizadas sobre el endpoint **/docente/gráficos** se ejecutaron dos casos: acceso sin login (B1) y docente con datos (B2), y ambos arrojaron los resultados esperados, redirección 302 a login y respuesta 200 al crear un gráfico con datos válidos.
+Para las pruebas realizadas sobre el endpoint **/docente/graficos** se ejecutaron dos casos: acceso sin login (B1) y docente con datos (B2), y ambos arrojaron los resultados esperados, redirección 302 a login y respuesta 200 al crear un gráfico con datos válidos.
 * Pruebas (B1/B2):
 
   * B1 (acceso): no autenticado en /docente/graficos/ → 302 a login.
