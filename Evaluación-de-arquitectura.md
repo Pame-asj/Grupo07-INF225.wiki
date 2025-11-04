@@ -84,4 +84,4 @@ Se requiere una arquitectura centrada en la persistencia confiable de datos, con
 - Revisión — Consistencia terminológica y ortografía del contenido (solo secciones del hito): `00 h : 20 m` 
 - Verificación — Estructura de encabezados y enlaces internos entre secciones: `00 h : 10 m` 
 
-**Tiempo total: ** **03 h : 30 m**
+**Tiempo total:**  `03 h : 30 m`
