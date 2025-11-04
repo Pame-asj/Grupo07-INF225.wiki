@@ -55,3 +55,13 @@ Para las pruebas realizadas sobre el endpoint **/docente/gráficos** se ejecutar
    - Qué: Calculamos en backend total, correctas e incorrectas por etiqueta, muestra también filter_warnings y mensaje “sin datos”.
    - Dónde: `AutoridadDocente/views.py`, `AutoridadDocente/templates/graficos.html`.
    - Por qué: Corrección/Transparencia (métricas únicas y consistentes) y Mantenibilidad.
+
+---
+
+### Evidencia de registro (trabajo y tiempo) — HU003 (Hito 4)
+
+- **Views — saneo/límite de filtros y avisos**: `00 h : 50 m`
+- **Template — avisos + tabla + gráfico**: `00 h : 35 m`
+- **Revisión y fixes**: `00 h : 35 m`
+
+**Tiempo total**: `02 h : 00 m`
