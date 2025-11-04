@@ -23,6 +23,17 @@ Para las pruebas realizadas sobre el endpoint **/docente/ensayos/crear** se ejec
 Se filtran las preguntas mostradas en el formulario de ensayos y se restringe la selección de preguntas con `is_free=False`.
 Rationale: refuerza el concern 1 de integridad y control de acceso al asegurar que las preguntas libres no puedan seleccionarse para crear ensayos, mejorando la funcional
 
+---
+
+### Evidencia de registro (trabajo y tiempo) — HU001 (Hito 4)
+
+- Forms — ajuste de `EnsayoForm` para filtrar preguntas: `00 h : 25 m`
+- Revisión y verificación manual en la interfaz, creación y edición de ensayo: `00 h : 20 m`
+
+**Tiempo total**: `00 h : 45 m`
+
+---
+
 ## **HU 3: Gráficos por etiquetas**
 
 ### Evaluación y pruebas
