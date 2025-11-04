@@ -19,6 +19,7 @@ Para las pruebas realizadas sobre el endpoint **/docente/ensayos/crear** se ejec
 
 ### Modificaciones de código
 - `AutoridadDocente/forms.py`
+
 Se filtran las preguntas mostradas en el formulario de ensayos y se restringe la selección de preguntas con `is_free=False`.
 Rationale: refuerza el concern 1 de integridad y control de acceso al asegurar que las preguntas libres no puedan seleccionarse para crear ensayos, mejorando la funcional
 
