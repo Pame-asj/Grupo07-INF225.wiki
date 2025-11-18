@@ -19,4 +19,4 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Endpoints tests ‐ HU Prioridad 2](Endpoints-tests-‐-HU-Prioridad-2)
 * [Evaluación de arquitectura](Evaluación-de-arquitectura)
 * [Iteración de HUs](Iteración-de-HUs)
-* [Inspección de código](Inspección-de-código)
+* [Inspección y mejoramiento](Inspección-y-mejoramiento)
