@@ -29,4 +29,8 @@ Plan de acción: agregar la etiqueta `<title>` para mejorar la fiabilidad y usab
 
 ***
 
-Tiempo estimado utilizado para hacer la inspección del código y elección de las issues: **40 minutos**
+## Tiempo estimado utilizado
+
+Inspección del código, elección de las issues y documentación de resultados: **40 minutos**
+
+Corrección de los quality issues y documentación de resultados: **20 minutos**
