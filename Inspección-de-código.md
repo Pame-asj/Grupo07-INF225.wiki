@@ -14,14 +14,19 @@ Plan de acción: seguir la recomendación hecha por Sonarcloud y cambiar `"__all
 
 ## Quality issue 2
 
-**Issue:**
+**Issue: Add a `<title>` tag to this page**
 
-Archivo: 
+Archivo: Proyecto/AutoridadDocente/templates/base_docente.html
 
-Tipo:
+Tipo: bug
 
-Severidad: 
+Severidad: mayor
 
-Descripción:
+Descripción: el archivo HTML no incluye la etiqueta `<title>`, afectando a la accesibilidad y experiencia de usuario. Como cada página HTML debe incluir esta etiqueta dentro del `<head>` por lo que la recomendación de Sonarcloud es agregar esta etiqueta al código.
 
-Plan de acción:
+Plan de acción: agregar la etiqueta `<title>` para mejorar la fiabilidad y usabilidad
+
+
+***
+
+Tiempo estimado utilizado para hacer la inspección del código y elección de las issues: **40 minutos**
