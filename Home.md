@@ -20,3 +20,4 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Evaluación de arquitectura](Evaluación-de-arquitectura)
 * [Iteración de HUs](Iteración-de-HUs)
 * [Inspección y mejoramiento](Inspección-y-mejoramiento)
+* [Reestimación de HUs](Reestimación-de-HUs)
