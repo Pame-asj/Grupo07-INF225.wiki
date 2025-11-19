@@ -20,4 +20,5 @@ Los elementos trabajados en esta sección son los siguientes:
 * [Evaluación de arquitectura](Evaluación-de-arquitectura)
 * [Iteración de HUs](Iteración-de-HUs)
 * [Inspección y mejoramiento](Inspección-y-mejoramiento)
+* [Análisis de pruebas con Apache JMeter](Análisis-de-pruebas-con-Apache-JMeter)
 * [Reestimación de HUs](Reestimación-de-HUs)
