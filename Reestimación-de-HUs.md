@@ -1,28 +1,29 @@
 ## Escala de Story Points
 
-Se mantiene la escala de Story Points utilizados anteriormente ya que los issues revisados, aun que introducen trabajo adicional, son cambios muy pequeños como para aumentar la escala.
-Usaremos: **1, 2, 3, 5, 8** (mayor número = más esfuerzo/incertidumbre).
+La inspección del código usando SonarCloud reveló problemas de mantenibilidad, estructuras de formularios, HTML incompletos y malas prácticas en ciertas secciones del código, y si bien no todas las Historias de Usuario fueron implementadas, éstas probablemente heredan estas complejidades. Considerando todo esto se ajustó la escala de Story Points con un rango mayor para reflejar mejor las tareas con gran incertidumbre por lo tanto la complejidad real del proyecto.
 
-- **1 SP**: muy pequeño, baja complejidad, sin riesgos.  
-- **2 SP**: pequeño, algunos detalles, baja incertidumbre.  
-- **3 SP**: mediano, varias tareas, integración simple.  
-- **5 SP**: grande, múltiples componentes o dependencias, riesgos moderados.  
-- **8 SP**: muy grande/alto riesgo; conviene **dividir** en HUs más chicas.
+Ahora usaremos: **1, 2, 3, 5, 8, 13** (mayor número = más esfuerzo/incertidumbre).
 
 ---
 
 ## Reestimación de HUs
 
 
-| HU | SP anterior| SP ajustada | Cambios producidos por los issues |
+| HU | SP anterior| SP ajustada | Justificación |
 |---|---:|---:|---|
-| **HU001** (preguntas "libres")  | **3** | **3** | No es afectada directamente, pero al utilizar ModelForms correctamente mejora la estabilidad del módulo de preguntas |
-| **HU002** (carga de resultados) | **5** | **5** | No se ve afectada |
-| **HU003** (Gráficos) | **3** | **3** | No afecta a la HU, pero al añadir el <title> mejora la consistencia general, por lo que el impacto es mínimo |
-| **HU004** (Reportes) | **5** | **5** | No se ve afectada |
-| **HU005** (Google Classroom) | **2** | **2** | No se ve afectada |
+| **HU001** (preguntas "libres")  | **3** | **5** | Se detectaron issues en los formularios asociados a esta área (como el uso de `fields = "__all__"`) por lo que refleja mayor complejidad de mantenibilidad |
+| **HU002** (carga de resultados) | **5** | **8** | Aunque no se alcanzó a implementar, la inspección reveló varios issues con code smells y validaciones similares en código que está relacionado con esta HU por lo que implicaría una mayor complejidad en comparación a la estimada originalmente |
+| **HU003** (Gráficos) | **3** | **3** | La inspección no evidenció problemas en esta sección, por lo que la complejidad real coincide con la estimación inicial |
+| **HU004** (Reportes) | **5** | **8** | Aun que no se desarrolló, se mostraron problemas en plantillas HTML bases y mantenibilidad de vistas que son importantes para la generación de reportes |
+| **HU005** (Google Classroom) | **2** | **2** | No está implementada y la inspección no reveló problemas relacionados por su complejidad se mantiene |
 
 ---
 
-Tiempo utilizado en reestimar y analizar los cambios:  **30 minutos**
+## Análisis de precisión  de las estimaciones
+
+En general las estimaciones iniciales fueron un poco más optimistas de lo que realmente eran, de las HUs ya implementadas la 1 fue más compleja de lo previsto y la 3 fue acorde con la estimación, para la HU 5 se mantuvo la estimación, mientras que las otras HUs que no se alcanzaron a implementar en el semestre fueron subestimadas al no contemplar todos los problemas de mantenibilidad y fiabilidad que aparecieron durante la inspección.
+
+---
+
+Tiempo utilizado en reestimar y analizar los cambios:  **40 minutos**
 
